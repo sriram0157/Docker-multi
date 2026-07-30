@@ -1,1 +1,2 @@
-
+name: hello
+echo "hello"
